@@ -46,4 +46,4 @@ If this policy changes, the new version will be posted on this page with a new d
 
 ## Contact
 
-Questions about this policy: **stroidgunner.support@gmail.com**
+Questions about this policy: **[stroidgunner.support@gmail.com](mailto:stroidgunner.support@gmail.com)**
